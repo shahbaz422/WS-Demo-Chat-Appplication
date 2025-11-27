@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/chatListFragment">
+
+    <fragment
+        android:id="@+id/chatListFragment"
+        android:name="app.md.chatappdemo.ui.chatlist.ChatListFragment"
+        android:label="Chats">
+        <action
+            android:id="@+id/action_chatList_to_chatDetail"
+            app:destination="@id/chatDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/chatDetailFragment"
+        android:name="app.md.chatappdemo.ui.chatdetail.ChatDetailFragment"
+        android:label="Chat">
+        <argument
+            android:name="chatId"
+            android:defaultValue="1L"
+            app:argType="long" />
+    </fragment>
+</navigation>
